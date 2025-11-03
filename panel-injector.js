@@ -513,7 +513,7 @@
                 type="password"
                 id="myformsnapper-gemini-api-key"
                 placeholder="Paste your Gemini API key here..."
-                value="AIzaSyBwOa96i3OLSaZCwnzJdUeO6CuLLRy9K7Y"
+                value="xx"
                 style="width: 100%; padding: 8px; border: 1px solid #d1d5db; border-radius: 4px; font-size: 12px; font-family: monospace; margin-bottom: 8px;"
               />
               <div style="display: flex; gap: 8px;">
