@@ -7,7 +7,7 @@ import { getAI, getGenerativeModel } from 'firebase/ai';
 
 // Firebase Configuration (from firebase-config.js)
 const FIREBASE_CONFIG = {
-  apiKey: "AIzaSyA5y2cavuR-9yYn7puHBscZ64nAvhQ8L40",
+  apiKey: "xx",
   authDomain: "formfiller-5ee84.firebaseapp.com",
   projectId: "formfiller-5ee84",
   storageBucket: "formfiller-5ee84.firebasestorage.app",
